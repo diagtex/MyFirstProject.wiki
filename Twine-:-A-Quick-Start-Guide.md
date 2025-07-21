@@ -197,8 +197,7 @@ Visual Installation Guide
 
 <details>
   <summary>Navigating Twine (Click to expand)</summary> 
-
+<img width="996" height="547" alt="image" src="https://github.com/diagtex/MyFirstProject/blob/main/Wiki_Images/Navigating%20Twine%20Gif.gif" />\
 </details>
-
 
 > Disclaimer: Content in this guide may be incorrect or outdated as of July 17, 2025. Content is updated on a semi-regular schedule. This was created for my portfolio. Thank You.
