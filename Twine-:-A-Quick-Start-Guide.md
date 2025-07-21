@@ -6,12 +6,11 @@
 3. [How to Use twine](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#how-to-use-twine)
 4. [Visual Installation Guide](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#visual-guide) 
 
+# Overview
+
 <p align="center">
   <img width="460" height="300" src="https://github.com/diagtex/MyFirstProject/blob/main/Wiki_Images/Twine%20Logo.png">
 </p>
-
-
-# Overview
 
 ## What is Twine?
 Twine is an open-source tool for telling interactive, nonlinear stories. It can be used in either a Desktop application (required download and installation) or via your devices web browser.
