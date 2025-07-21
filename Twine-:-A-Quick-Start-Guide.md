@@ -1,10 +1,10 @@
 > Disclaimer: This is example software documentation and help content on GitHub Wiki for Dago's technical writing portfolio. I am not affiliated with Twine in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of July 17, 2025. 
 
 # Table of Contents
-1. [What is Twine?]()
-2. [How to Download and Install Twine ]()
-3. [How to Use twine]()
-4. [Visual Installation Guide]() 
+1. [What is Twine?](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#what-is-twine)
+2. [How to Download and Install Twine ](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#how-to-download-and-install-twine)
+3. [How to Use twine](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#how-to-use-twine)
+4. [Visual Installation Guide](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#visual-guide) 
 
 # Overview
 
@@ -21,7 +21,7 @@ From The Twine Website...
 > Additional information available on [Twines Installation Guide](https://twinery.org/reference/en/getting-started/installing.html) 
 1. Head to: [Twine](https://twinery.org/)
 2. Click on the "Download Desktop app", or "Use in your Browser"
-<img width="844" height="119" alt="image" src="https://github.com/user-attachments/assets/3189b2e9-654f-4353-a54c-066aef2f0fec" />  
+<img width="536" height="74" alt="image" src="https://github.com/user-attachments/assets/ac5a2d69-8b19-4a1a-bb64-7797f1a88e77" />  
 
 3. _Browsers_, you will be given a few messages then launched directly into the story editor. 
 > Launching in your browser will not require an installation,  
@@ -34,6 +34,8 @@ From The Twine Website...
 
 * Select if this will be for you or any user on the device
 * Select your installation location (default: _C:\Program Files\Twine_)
+
+> You can see more on the installation prompts below, in our [Visual Guide Section](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#examples).
 
 
 ### _Difference Between the Desktop App and Browser versions_
@@ -121,7 +123,7 @@ If you're using Twine on a computer, how you uninstall varies by the platform yo
 * **On macOS**, delete the Twine app from your Applications folder.
 * **On Windows**, right-click the Twine entry in your Start menu and choose Uninstall.
 
-### Examples
+### Visual Guide
 
 <details>
   <summary>Visual Installation Guide (Click to expand)</summary> 
