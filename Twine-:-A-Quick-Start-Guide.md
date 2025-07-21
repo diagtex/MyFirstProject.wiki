@@ -94,7 +94,7 @@ No matter where you are in Twine, there will be a tab at the end of the top tool
 * [Dialogs](https://twinery.org/reference/en/getting-started/getting-around.html#dialogs)
 Certain actions in Twine will open dialog boxes along one side of the screen with more detail about a particular action. For example, editing a passage will open a dialog box with the passage text.  
 
-<img width="1022" height="656" alt="image" src="https://github.com/user-attachments/assets/ee5ecb2a-8abd-48db-b067-005d78a90e4a" />
+<img width="1022" height="656" alt="image" src="https://github.com/user-attachments/assets/83840ea2-4e81-467d-bedc-57bff8760638" />
 
 Dialog boxes have a few controls in their title bar:
 
