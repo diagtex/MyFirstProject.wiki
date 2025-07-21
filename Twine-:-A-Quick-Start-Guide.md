@@ -6,6 +6,11 @@
 3. [How to Use twine](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#how-to-use-twine)
 4. [Visual Installation Guide](https://github.com/diagtex/MyFirstProject/wiki/Twine-%3A-A-Quick-Start-Guide/_edit#visual-guide) 
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/diagtex/MyFirstProject/blob/main/Wiki_Images/Twine%20Logo.png">
+</p>
+
+
 # Overview
 
 ## What is Twine?
